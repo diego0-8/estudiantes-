@@ -1,0 +1,480 @@
+/*
+ * Archivo CSS para la interfaz de LiveAgent
+ * Este archivo contiene todos los estilos para el HTML5.
+ */
+
+/* -------------------- Estilos globales y de cuerpo -------------------- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0 10px;
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+
+}
+
+.main-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* -------------------- Sidebar Izquierda -------------------- */
+.sidebar-left {
+    width: 80px;
+    background-color: #1a202c;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.nav-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #a0aec0;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-icon:hover {
+    background-color: #2d3748;
+    color: #e2e8f0;
+}
+
+.nav-icon.active {
+    background-color: #2563eb;
+    color: #fff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.power-off {
+    margin-top: auto;
+}
+
+/* -------------------- Sidebar Derecha -------------------- */
+.sidebar-right {
+    width: 64px;
+    background-color: #22c55e;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+}
+
+.add-button {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    color: #22c55e;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.add-button:hover {
+    transform: scale(1.1);
+}
+
+.sidebar-text {
+    font-size: 10px;
+    font-weight: 600;
+    transform: rotate(-90deg);
+    white-space: nowrap;
+    margin-top: -24px;
+    letter-spacing: 1px;
+}
+
+/* -------------------- Contenido Principal -------------------- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.header-tabs {
+    display: flex;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: #718096;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.status-badge {
+    background-color: #fff;
+    border-radius: 9999px;
+    padding: 8px 16px;
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #22c55e;
+    border-radius: 9999px;
+}
+
+.status-text {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.toggle-switch {
+    width: 48px;
+    height: 24px;
+    border-radius: 9999px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.gray-switch {
+    background-color: #d1d5db;
+}
+
+.green-switch {
+    background-color: #22c55e;
+}
+
+.toggle-dot {
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    border-radius: 9999px;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px -1px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.green-switch .toggle-dot {
+    transform: translateX(24px);
+}
+
+.profile-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #e2e8f0;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #718096;
+    font-size: 0.875rem;
+}
+
+.content-panel {
+    flex-grow: 1;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    padding: 24px;
+}
+
+/* -------------------- Navegación Interior -------------------- */
+.inner-nav {
+    width: 240px;
+    flex-shrink: 0;
+    padding-right: 24px;
+    border-right: 1px solid #e2e8f0;
+}
+
+.nav-heading {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #718096;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-item:hover {
+    background-color: #f7fafc;
+}
+
+.nav-item.active {
+    background-color: #f7fafc;
+    color: #4299e1;
+}
+
+.nav-item .icon {
+    margin-right: 12px;
+}
+
+/* -------------------- Panel de Tabla -------------------- */
+.table-panel {
+    flex-grow: 1;
+    /* padding-left: 24px; */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 13px 26px 0px;
+}
+
+.table-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.table-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination-text {
+    font-size: 0.875rem;
+    color: #718096;
+}
+
+.pagination-buttons {
+    display: flex;
+    gap: 4px;
+}
+
+.action-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    color: #718096;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #edf2f7;
+    color: #4a5568;
+}
+
+.filter-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.tabs-container {
+    display: flex;
+    flex-grow: 1;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.tab-button {
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #718096;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    transition: color 0.2s, border-bottom-color 0.2s;
+}
+
+.tab-button:hover {
+    color: #2d3748;
+}
+
+.tab-button.active {
+    color: #4299e1;
+    border-bottom-color: #4299e1;
+}
+
+.search-box {
+    position: relative;
+    width: 256px;
+    margin-left: 16px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 8px 16px 8px 40px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    outline: none;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+}
+
+/* -------------------- Tabla de datos -------------------- */
+.table-container {
+    overflow-y: auto;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    max-height: 70vh; /* Ajustable */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #f7fafc;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+th, td {
+    padding: 12px 24px;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+tbody tr:hover {
+    background-color: #fcfcfd;
+}
+
+td {
+    font-size: 0.875rem;
+    color: #1a202c;
+}
+
+/* Insignias de estado (Badges) */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.badge.incoming {
+    background-color: #2563eb;
+}
+
+.badge.outgoing {
+    background-color: #f59e0b;
+}
+
+.badge.missed {
+    background-color: #ef4444;
+}
+
+.badge.answered {
+    background-color: #22c55e;
+}
+
+/* Estilo para la barra de desplazamiento de la tabla */
+.table-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background-color: #d1d5db;
+    border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background-color: #f3f4f6;
+}

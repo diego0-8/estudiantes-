@@ -1,0 +1,590 @@
+[26-Aug-2025 23:02:00 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.clientes' doesn't exist
+[26-Aug-2025 23:02:00 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT \n       ...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(688): Database->fetch('SELECT \n       ...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(27): CoordinadorController->getEstadisticasCoordinador(17)
+#3 C:\xampp\htdocs\tickest1.2\index.php(93): CoordinadorController->dashboard()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[26-Aug-2025 23:12:34 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.clientes' doesn't exist
+[26-Aug-2025 23:12:34 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT \n       ...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(688): Database->fetch('SELECT \n       ...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(27): CoordinadorController->getEstadisticasCoordinador(17)
+#3 C:\xampp\htdocs\tickest1.2\index.php(93): CoordinadorController->dashboard()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[26-Aug-2025 23:12:35 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.clientes' doesn't exist
+[26-Aug-2025 23:12:35 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT \n       ...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(688): Database->fetch('SELECT \n       ...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(27): CoordinadorController->getEstadisticasCoordinador(17)
+#3 C:\xampp\htdocs\tickest1.2\index.php(93): CoordinadorController->dashboard()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[26-Aug-2025 23:35:37 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'usuario' in 'where clause'
+[26-Aug-2025 23:35:37 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT * FROM u...', Array)
+#1 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(21): Database->fetch('SELECT * FROM u...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(280): UsuarioModel->authenticateUser('juan_admin', 'ipscoor123')
+#3 C:\xampp\htdocs\tickest1.2\index.php(32): mostrarLogin()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[26-Aug-2025 23:49:26 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_asignaciones' doesn't exist
+[26-Aug-2025 23:49:26 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(63): Database->query('SELECT ha.*, \r\n...', Array)
+#1 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(312): Database->fetchAll('SELECT ha.*, \r\n...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\AdminController.php(29): UsuarioModel->getHistorialAsignaciones(5)
+#3 C:\xampp\htdocs\tickest1.2\index.php(43): AdminController->dashboard()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[26-Aug-2025 23:50:34 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, string given in C:\xampp\htdocs\tickest1.2\views\admin_dashboard.php on line 389
+[26-Aug-2025 23:50:36 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:36 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, string given in C:\xampp\htdocs\tickest1.2\views\admin_dashboard.php on line 389
+[26-Aug-2025 23:50:40 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:40 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:41 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, string given in C:\xampp\htdocs\tickest1.2\views\admin_dashboard.php on line 389
+[26-Aug-2025 23:50:42 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:42 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 318
+[26-Aug-2025 23:50:42 Europe/Berlin] PHP Warning:  Undefined variable $coordinadores in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:42 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\tickest1.2\views\admin_usuarios.php on line 369
+[26-Aug-2025 23:50:43 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, string given in C:\xampp\htdocs\tickest1.2\views\admin_dashboard.php on line 389
+[27-Aug-2025 14:38:53 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.clientes' doesn't exist
+[27-Aug-2025 14:38:53 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT \n       ...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(249): Database->fetch('SELECT \n       ...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(27): AsesorController->getEstadisticasAsesor(4)
+#3 C:\xampp\htdocs\tickest1.2\index.php(184): AsesorController->dashboard()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 14:52:48 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.proxima_fecha' in 'field list'
+[27-Aug-2025 14:52:48 Europe/Berlin] Error en obtenerNotificaciones: Error en la consulta de base de datos
+[27-Aug-2025 14:53:17 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.proxima_fecha' in 'field list'
+[27-Aug-2025 14:53:17 Europe/Berlin] Error en obtenerNotificaciones: Error en la consulta de base de datos
+[27-Aug-2025 16:00:26 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 16:00:26 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(226): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 16:00:29 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 16:00:29 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(226): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 16:12:55 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 16:12:55 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(226): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 16:32:07 Europe/Berlin] Error al insertar en usuarios: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'email'
+[27-Aug-2025 16:32:07 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error al insertar datos in C:\xampp\htdocs\tickest1.2\models\Database.php:79
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(89): Database->insert('usuarios', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AdminController.php(108): UsuarioModel->createUsuario(Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(62): AdminController->createUsuario()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 79
+[27-Aug-2025 16:32:14 Europe/Berlin] Error al insertar en usuarios: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'email'
+[27-Aug-2025 16:32:14 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error al insertar datos in C:\xampp\htdocs\tickest1.2\models\Database.php:79
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(89): Database->insert('usuarios', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AdminController.php(108): UsuarioModel->createUsuario(Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(62): AdminController->createUsuario()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 79
+[27-Aug-2025 16:32:28 Europe/Berlin] Error al insertar en usuarios: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'email'
+[27-Aug-2025 16:32:28 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error al insertar datos in C:\xampp\htdocs\tickest1.2\models\Database.php:79
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(89): Database->insert('usuarios', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AdminController.php(108): UsuarioModel->createUsuario(Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(62): AdminController->createUsuario()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 79
+[27-Aug-2025 16:33:39 Europe/Berlin] Error al insertar en usuarios: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'email'
+[27-Aug-2025 16:33:39 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error al insertar datos in C:\xampp\htdocs\tickest1.2\models\Database.php:79
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\UsuarioModel.php(89): Database->insert('usuarios', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AdminController.php(108): UsuarioModel->createUsuario(Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(62): AdminController->createUsuario()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 79
+[27-Aug-2025 17:08:38 Europe/Berlin] Intentando insertar usuario: {"cedula":"TEST_1756307318","nombre_completo":"Coordinador de Prueba","username":"coord_test_1756307318","email":"coord_test_1756307318@sistema.com","password":"password123","rol":"coordinador","estado":"activo","coordinador_id":null}
+[27-Aug-2025 17:08:38 Europe/Berlin] Usuario creado exitosamente con ID: 12
+[27-Aug-2025 18:23:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::fetch_assoc() in C:\xampp\htdocs\tickest1.2\verificar_estructura.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\verificar_estructura.php on line 11
+[27-Aug-2025 18:46:44 Europe/Berlin] Iniciando procesamiento de archivo para coordinador: 15
+[27-Aug-2025 18:46:44 Europe/Berlin] Iniciando procesamiento de archivo grande: 213 bytes
+[27-Aug-2025 18:46:44 Europe/Berlin] Abriendo archivo CSV: C:\xampp\tmp\php62D4.tmp
+[27-Aug-2025 18:46:44 Europe/Berlin] Leyendo encabezados del CSV
+[27-Aug-2025 18:46:44 Europe/Berlin] Encabezados encontrados: nombre, cedula, telefono
+[27-Aug-2025 18:46:44 Europe/Berlin] Índices de columnas obligatorias:
+[27-Aug-2025 18:46:44 Europe/Berlin] - Nombre: 0
+[27-Aug-2025 18:46:44 Europe/Berlin] - Celular: 2
+[27-Aug-2025 18:46:44 Europe/Berlin] - Correo: 
+[27-Aug-2025 18:46:44 Europe/Berlin] - Dirección: 
+[27-Aug-2025 18:46:44 Europe/Berlin] - Ciudad: 
+[27-Aug-2025 18:46:44 Europe/Berlin] Error en procesarArchivo: El archivo debe contener las columnas obligatorias: nombre, celular, correo, direccion, ciudad. Columnas encontradas: nombre, cedula, telefono
+[27-Aug-2025 18:46:44 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\tickest1.2\index.php(153): CoordinadorController->procesarArchivo()
+#1 {main}
+[27-Aug-2025 18:46:44 Europe/Berlin] Rollback de transacción completado
+[27-Aug-2025 18:46:44 Europe/Berlin] Archivo CSV cerrado
+[27-Aug-2025 18:54:10 Europe/Berlin] Iniciando procesamiento de archivo para coordinador: 15
+[27-Aug-2025 18:54:10 Europe/Berlin] Iniciando procesamiento de archivo grande: 348 bytes
+[27-Aug-2025 18:54:10 Europe/Berlin] Abriendo archivo CSV: C:\xampp\tmp\php30C6.tmp
+[27-Aug-2025 18:54:10 Europe/Berlin] Leyendo encabezados del CSV
+[27-Aug-2025 18:54:10 Europe/Berlin] Encabezados encontrados: nombre, celular, correo, direccion, ciudad
+[27-Aug-2025 18:54:10 Europe/Berlin] Índices de columnas obligatorias:
+[27-Aug-2025 18:54:10 Europe/Berlin] - Nombre: 0
+[27-Aug-2025 18:54:10 Europe/Berlin] - Celular: 1
+[27-Aug-2025 18:54:10 Europe/Berlin] - Correo: 2
+[27-Aug-2025 18:54:10 Europe/Berlin] - Dirección: 3
+[27-Aug-2025 18:54:10 Europe/Berlin] - Ciudad: 4
+[27-Aug-2025 18:54:10 Europe/Berlin] Columnas obligatorias encontradas:
+[27-Aug-2025 18:54:10 Europe/Berlin] - Nombre (índice 0): nombre
+[27-Aug-2025 18:54:10 Europe/Berlin] - Celular (índice 1): celular
+[27-Aug-2025 18:54:10 Europe/Berlin] - Correo (índice 2): correo
+[27-Aug-2025 18:54:10 Europe/Berlin] - Dirección (índice 3): direccion
+[27-Aug-2025 18:54:10 Europe/Berlin] - Ciudad (índice 4): ciudad
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 19:36:46 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:36:46 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:36:57 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:36:57 Europe/Berlin] Error configurando nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:36:59 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:36:59 Europe/Berlin] Error configurando nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 19:44:25 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:25 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:44:31 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:44:31 Europe/Berlin] Error configurando nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:44:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.coordinador_id' in 'where clause'
+[27-Aug-2025 19:44:43 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(63): Database->query('SELECT e.* FROM...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(805): Database->fetchAll('SELECT e.* FROM...', Array)
+#2 C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php(338): CoordinadorController->getClientesDisponibles(15)
+#3 C:\xampp\htdocs\tickest1.2\index.php(136): CoordinadorController->tareas()
+#4 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 19:44:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:44:50 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:46:00 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.coordinador_id' in 'where clause'
+[27-Aug-2025 19:46:17 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.coordinador_id' in 'where clause'
+[27-Aug-2025 19:50:04 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'fecha_asignacion' in 'field list'
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 19:53:43 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 19:53:43 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 19:53:49 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.configuracion_coordinador' doesn't exist
+[27-Aug-2025 19:53:49 Europe/Berlin] Error configurando nombre base de datos: Error en la consulta de base de datos
+[27-Aug-2025 20:29:47 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\tickest1.2\test_modal_base_datos.php:14) in C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php on line 1437
+[27-Aug-2025 20:53:25 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\tickest1.2\test_modal_base_datos.php:14) in C:\xampp\htdocs\tickest1.2\controllers\CoordinadorController.php on line 1437
+[27-Aug-2025 20:53:38 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 20:53:38 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 20:53:38 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 20:53:38 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 20:53:38 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 20:53:38 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 20:53:38 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 20:53:38 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 20:53:38 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 20:53:38 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 20:54:01 Europe/Berlin] Iniciando procesamiento de archivo para coordinador: 15
+[27-Aug-2025 20:54:01 Europe/Berlin] Iniciando procesamiento de archivo grande: 348 bytes
+[27-Aug-2025 20:54:01 Europe/Berlin] Abriendo archivo CSV: C:\xampp\tmp\phpED8E.tmp
+[27-Aug-2025 20:54:01 Europe/Berlin] Leyendo encabezados del CSV
+[27-Aug-2025 20:54:01 Europe/Berlin] Encabezados encontrados: nombre, celular, correo, direccion, ciudad
+[27-Aug-2025 20:54:01 Europe/Berlin] Índices de columnas obligatorias:
+[27-Aug-2025 20:54:01 Europe/Berlin] - Nombre: 0
+[27-Aug-2025 20:54:01 Europe/Berlin] - Celular: 1
+[27-Aug-2025 20:54:01 Europe/Berlin] - Correo: 2
+[27-Aug-2025 20:54:01 Europe/Berlin] - Dirección: 3
+[27-Aug-2025 20:54:01 Europe/Berlin] - Ciudad: 4
+[27-Aug-2025 20:54:01 Europe/Berlin] Columnas obligatorias encontradas:
+[27-Aug-2025 20:54:01 Europe/Berlin] - Nombre (índice 0): nombre
+[27-Aug-2025 20:54:01 Europe/Berlin] - Celular (índice 1): celular
+[27-Aug-2025 20:54:01 Europe/Berlin] - Correo (índice 2): correo
+[27-Aug-2025 20:54:01 Europe/Berlin] - Dirección (índice 3): direccion
+[27-Aug-2025 20:54:01 Europe/Berlin] - Ciudad (índice 4): ciudad
+[27-Aug-2025 20:59:24 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 20:59:24 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 21:02:23 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 21:02:23 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 21:02:24 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 21:02:24 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Error en la consulta de base de datos in C:\xampp\htdocs\tickest1.2\models\Database.php:53
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\models\Database.php(58): Database->query('SELECT COUNT(*)...', Array)
+#1 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(215): Database->fetch('SELECT COUNT(*)...', Array)
+#2 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#3 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\models\Database.php on line 53
+[27-Aug-2025 21:07:34 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 21:08:16 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 21:08:56 Europe/Berlin] Error en consulta SQL: SQLSTATE[HY093]: Invalid parameter number
+[27-Aug-2025 21:10:45 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.asesor_id' in 'where clause'
+[27-Aug-2025 21:11:26 Europe/Berlin] PHP Fatal error:  Cannot redeclare getEstadoBadgeClass() (previously declared in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:485) in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 417
+[27-Aug-2025 21:13:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(279): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
+[27-Aug-2025 21:13:23 Europe/Berlin] PHP Warning:  Undefined array key "cedula" in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 297
+[27-Aug-2025 21:13:23 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 297
+[27-Aug-2025 21:13:23 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:299
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(61): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 299
+[27-Aug-2025 21:13:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(279): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
+[27-Aug-2025 21:13:31 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(148): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:13:49 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(148): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:13:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(148): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:13:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(279): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
+[27-Aug-2025 21:14:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(148): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:14:07 Europe/Berlin] PHP Warning:  Undefined array key "cedula" in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 297
+[27-Aug-2025 21:14:07 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 297
+[27-Aug-2025 21:14:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:299
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(61): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 299
+[27-Aug-2025 21:16:58 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:286
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 286
+[27-Aug-2025 21:18:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:21:58 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nombre' in 'field list'
+[27-Aug-2025 21:22:39 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nombre' in 'field list'
+[27-Aug-2025 21:23:12 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nombre' in 'field list'
+[27-Aug-2025 21:26:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:286
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 286
+[27-Aug-2025 21:26:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:33 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:33 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:34 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 21:31:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:38 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(281): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
+[27-Aug-2025 21:31:40 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:40 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:31:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 21:31:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:47:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:47:15 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:47:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 21:47:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 21:47:21 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:22:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 22:22:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:22:26 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'proxima_fecha' in 'field list'
+[27-Aug-2025 22:24:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:25 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php:251
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(150): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(239): AsesorController->clientes()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_clientes.php on line 251
+[27-Aug-2025 22:24:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 22:24:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(281): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
+[27-Aug-2025 22:24:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php:275
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(63): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(233): AsesorController->dashboard()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_dashboard.php on line 275
+[27-Aug-2025 22:25:50 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php:193
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(793): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(281): AsesorController->gestionarEstudiante()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php on line 193
+[27-Aug-2025 22:28:56 Europe/Berlin] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\xampp\htdocs\tickest1.2\test_vista_gestionar.php on line 11
+[27-Aug-2025 22:33:08 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php:193
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(793): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(281): AsesorController->gestionarEstudiante()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php on line 193
+[27-Aug-2025 22:33:09 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php:193
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(793): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(281): AsesorController->gestionarEstudiante()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php on line 193
+[27-Aug-2025 22:33:09 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php:193
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(793): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(281): AsesorController->gestionarEstudiante()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php on line 193
+[27-Aug-2025 22:33:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php:193
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(793): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(281): AsesorController->gestionarEstudiante()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_gestionar_estudiante.php on line 193
+[27-Aug-2025 23:36:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 23:36:50 Europe/Berlin] Error obteniendo total cargues: Error en la consulta de base de datos
+[27-Aug-2025 23:36:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 23:36:50 Europe/Berlin] Error obteniendo total estudiantes: Error en la consulta de base de datos
+[27-Aug-2025 23:36:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'coordinador_id' in 'where clause'
+[27-Aug-2025 23:36:50 Europe/Berlin] Error obteniendo total estudiantes disponibles: Error en la consulta de base de datos
+[27-Aug-2025 23:36:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 23:36:50 Europe/Berlin] Error obteniendo último cargue: Error en la consulta de base de datos
+[27-Aug-2025 23:36:50 Europe/Berlin] Error en consulta SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'sistema_gestion.historial_cargues' doesn't exist
+[27-Aug-2025 23:36:50 Europe/Berlin] Error obteniendo historial cargues: Error en la consulta de base de datos
+[27-Aug-2025 23:42:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getEstadoBadgeClass() in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php:214
+Stack trace:
+#0 C:\xampp\htdocs\tickest1.2\controllers\AsesorController.php(281): include()
+#1 C:\xampp\htdocs\tickest1.2\index.php(275): AsesorController->citas()
+#2 {main}
+  thrown in C:\xampp\htdocs\tickest1.2\views\asesor_citas.php on line 214
